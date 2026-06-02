@@ -1,0 +1,16 @@
+node_modules/
+.DS_Store
+/dist
+/build
+/.cache
+.env
+.env.local
+.env.*.local
+
+# Vite
+dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
